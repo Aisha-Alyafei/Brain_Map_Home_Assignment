@@ -4,6 +4,6 @@ This project visualizes brain data from Neurosynth associated with the term "Lea
 
 ## Table of Contents
 - LearningMap.ipynb
-- Anatomical.nii.gz
-- Learning_uniformity-test_z_FDR_0.01.nii.gz
+- anatomical.nii.gz
+- learning_uniformity-test_z_FDR_0.01.nii.gz
 - README.md
