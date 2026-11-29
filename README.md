@@ -1,4 +1,4 @@
-# Brain_Map_Home_Assignment
+# Learning Brain Map
 Aisha Alyafei 
 
 November 29, 2026
