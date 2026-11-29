@@ -3,7 +3,7 @@ Aisha Alyafei
 
 November 28, 2026
 
-Neurosynth: https://neurosynth.org/analyses/terms/learning/
+Neurosynth Link: https://neurosynth.org/analyses/terms/learning/
 
 This project visualizes brain data from Neurosynth associated with the term "Learning", a topic that is important to me because I worked in the field of learning. I created two figures in VS Code: a brain map showing the brain regions most consistently linked to learning, and a histogram showing the distribution of the positive values in the data. To complete the project, I used several Python tools, including glob, nibabel, nilearn, and matplotlib. 
 
