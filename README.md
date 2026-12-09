@@ -19,3 +19,8 @@ This project visualizes brain data from Neurosynth associated with the term "Lea
 - nibabel
 - nilearn
 - matplotlib
+
+
+**Rozemarijn's Feedback points **
+Hi Aisha, I think you created a nice concince code with clear figures. I like how you explained in detail what all the steps are and do. 
+* 1 thing you might add to this explaination in beginning the code with writing down all the packages used, so people can download them in the terminal. Especially since you used nilearn, which we did not use in class. 
