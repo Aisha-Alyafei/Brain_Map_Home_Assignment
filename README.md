@@ -12,7 +12,7 @@ This project visualizes brain data from Neurosynth associated with the term "Lea
 - anatomical.nii.gz: Here is the brain anatomy for the Learning map. 
 - learning_uniformity-test_z_FDR_0.01.nii.gz: The active brain areas that are associated with Learning.
 - README.md: It shows the project overview and tools.
-- Home_Assignment_Pull_Request_Screenshot.pdf: screenshot of my pull request feedback.
+- Home_Assignment_Pull_Request_Screenshot.pdf: Screenshot of my pull request feedback.
 
 ## Python Packages
 - glob
